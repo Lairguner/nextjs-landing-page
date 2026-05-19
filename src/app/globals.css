@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--bg-bone);
+  --color-foreground: var(--text-charcoal);
+  --font-display: var(--font-bodoni), ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-main: var(--font-public-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --bg-bone: oklch(98% 0.005 80);
+  --text-charcoal: oklch(15% 0.01 80);
+  --accent-muted: oklch(85% 0.01 80);
+  --accent-brand: #FFCE00;
+}
+
+body {
+  background-color: var(--bg-bone);
+  color: var(--text-charcoal);
+  font-family: var(--font-main);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: var(--text-charcoal);
+  color: var(--bg-bone);
+}
